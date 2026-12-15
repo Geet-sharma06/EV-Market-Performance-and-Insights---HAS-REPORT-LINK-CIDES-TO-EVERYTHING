@@ -1,10 +1,20 @@
 \# Electric Vehicle Market Performance and Insights
-WEBSITE LINK :https://ev-market-performance-and-insights-866g.onrender.com
+WEBSITE LINK :https://ev-market-performance-and-insights-866g.onrender.com  (access website and check dashboard and story directly through the link)
 
 
 \## Project Overview
 
-This project presents an interactive Electric Vehicle (EV) Market Performance and Insights Dashboard. It helps users explore EV market information through data visualizations and an interactive website.
+ Project Overview
+The Electric Vehicle Market Performance & Insights project is a data analytics and visualization-based project developed to explore the growth, development and performance of the electric vehicle industry.
+
+The project aims to present meaningful information about the EV market through interactive dashboards and visual storytelling. It helps users understand market trends, compare performance and explore important patterns in the electric vehicle industry.
+2. Objectives of the Project
+The main objectives are:
+- To understand the growth and development of the electric vehicle market.
+- To analyze electric vehicle market performance.
+- To identify important trends and patterns through data visualization.
+- To present complex market information in a simple and understandable format.
+- To provide an interactive platform for exploring EV-related insights.
 
 
 
@@ -26,7 +36,7 @@ This project presents an interactive Electric Vehicle (EV) Market Performance an
 
 1\. Home Page – Introduction to the project.
 
-2\. Dashboard – Displays interactive EV market visualizations.
+2\. Dashboard – Displays interactive EV market visualizations. INCLUDES 8 TYPES OF VISUALIZATION
 
 3\. Story – Presents insights through Tableau Story.
 
