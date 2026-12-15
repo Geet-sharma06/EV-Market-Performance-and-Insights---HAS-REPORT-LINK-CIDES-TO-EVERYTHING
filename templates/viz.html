@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ title }}</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        h2 {
+            padding: 10px 20px;
+        }
+        iframe {
+            width: 100%;
+            height: 85vh;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>{{ title }}</h2>
+
+    {% if url %}
+        <iframe
+            src="{{ url }}?:showVizHome=no&:embed=true"
+            allowfullscreen>
+        </iframe>
+    {% else %}
+        <h3>Tableau link is missing.</h3>
+    {% endif %}
+
+</body>
+</html>
