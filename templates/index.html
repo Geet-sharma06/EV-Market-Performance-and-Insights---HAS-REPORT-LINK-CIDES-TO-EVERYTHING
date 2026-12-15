@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <h1>Electric Vehicle Market Performance &amp; Insights</h1>
+  <p>Explore the electric vehicle market through an interactive Tableau dashboard and a guided data story.</p>
+  <a class="button" href="{{ url_for('dashboard') }}">Open the dashboard</a>
+  <a class="button secondary" href="{{ url_for('story') }}">Read the story</a>
+</section>
+{% endblock %}
